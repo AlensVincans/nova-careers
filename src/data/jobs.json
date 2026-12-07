@@ -1,0 +1,50 @@
+[
+  {
+    "id": "frontend-developer",
+    "title": "Frontend Developer",
+    "team": "Engineering",
+    "description": "Build accessible and intuitive digital experiences using modern web technologies.",
+    "location": "Remote",
+    "employmentType": "Full-time"
+  },
+  {
+    "id": "backend-developer",
+    "title": "Backend Developer",
+    "team": "Engineering",
+    "description": "Design reliable APIs and scalable services that power our products.",
+    "location": "Remote",
+    "employmentType": "Full-time"
+  },
+  {
+    "id": "product-designer",
+    "title": "Product Designer",
+    "team": "Design",
+    "description": "Turn complex challenges into simple and meaningful user experiences.",
+    "location": "Hybrid",
+    "employmentType": "Full-time"
+  },
+  {
+    "id": "product-manager",
+    "title": "Product Manager",
+    "team": "Product",
+    "description": "Shape product strategy and bring valuable ideas from concept to launch.",
+    "location": "Hybrid",
+    "employmentType": "Full-time"
+  },
+  {
+    "id": "data-analyst",
+    "title": "Data Analyst",
+    "team": "Data",
+    "description": "Transform data into actionable insights that support better decisions.",
+    "location": "Remote",
+    "employmentType": "Full-time"
+  },
+  {
+    "id": "marketing-specialist",
+    "title": "Marketing Specialist",
+    "team": "Marketing",
+    "description": "Help Nova reach new audiences through thoughtful campaigns and storytelling.",
+    "location": "Hybrid",
+    "employmentType": "Full-time"
+  }
+]
