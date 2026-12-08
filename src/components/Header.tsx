@@ -1,10 +1,11 @@
+import Link from "next/link";
 import { ArrowUpRight, Asterisk } from "lucide-react";
 
 export default function Header() {
   return (
     <header className="border-b border-nova-border">
       <div className="mx-auto flex max-w-7xl items-center justify-between px-6 py-5 lg:px-10">
-        <a
+        <Link
           href="/"
           className="flex items-center gap-2"
           aria-label="Nova Careers homepage"
@@ -18,7 +19,7 @@ export default function Header() {
           <span className="text-xl font-bold tracking-tight">
             nova<span className="font-normal">.careers</span>
           </span>
-        </a>
+        </Link>
 
         <a
           href="#about"

@@ -1,6 +1,5 @@
 import { BriefcaseBusiness, MapPin } from "lucide-react";
 import type { Job } from "@/types/job";
-import Maintenance from "@/app/maintenance/page";
 
 interface JobCardProps {
   job: Job;

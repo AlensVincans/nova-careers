@@ -24,6 +24,7 @@ const benefits = [
 export default function About() {
   return (
     <section
+        id="about"
         aria-labelledby="about-heading"
         className="mx-auto max-w-7xl px-6 pb-16 pt-12 md:pb-24 md:pt-20 lg:px-10"
     >

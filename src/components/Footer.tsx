@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { ArrowUpRight, Asterisk } from "lucide-react";
 
 export default function Footer() {
@@ -6,7 +7,7 @@ export default function Footer() {
       <div className="mx-auto max-w-7xl px-6 py-14 lg:px-10">
         <div className="flex flex-col justify-between gap-8 md:flex-row md:items-center">
           <div>
-            <a
+            <Link
               href="/"
               aria-label="Nova Careers homepage"
               className="inline-flex items-center gap-2"
@@ -20,7 +21,7 @@ export default function Footer() {
               <span className="text-xl font-bold tracking-tight">
                 nova<span className="font-normal">.careers</span>
               </span>
-            </a>
+            </Link>
           </div>
           <nav
             aria-label="Footer navigation"
