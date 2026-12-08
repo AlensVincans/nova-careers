@@ -1,4 +1,16 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Nova Careers
+
+Адаптивный карьерный лендинг вымышленной IT-компании Nova,
+разработанный в рамках тестового задания с акцентом на SEO и AEO.
+
+## Стек технологий
+
+- Next.js (App Router)
+- React
+- TypeScript
+- Tailwind CSS
+- Lucide React
+- Vercel
 
 ## Getting Started
 
@@ -34,3 +46,41 @@ You can check out [the Next.js GitHub repository](https://github.com/vercel/next
 The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
 
 Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+
+## Особенности реализации
+
+- Статическая генерация страниц (SSG).
+- Компонентная архитектура.
+- Хранение вакансий и FAQ в JSON-файлах.
+- Адаптивный дизайн.
+- Доступность контента без JavaScript.
+- FAQ на основе нативных HTML элементов details и summary.
+
+## SEO и AEO
+
+- Семантическая HTML разметка.
+- Title и Meta Description.
+- Open Graph и Twitter Card.
+- Canonical URL.
+- JSON-LD (Organization и FAQPage).
+- Sitemap.xml и robots.txt.
+- Alt-атрибуты изображений.
+
+## Возможные улучшения SEO/AEO
+
+1. Создать отдельные страницы вакансий с разметкой JobPosting
+   для реальных вакансий.
+2. Расширить FAQ на основе поисковых запросов кандидатов.
+3. Подключить Google Search Console для анализа индексации.
+4. Дополнить информацию о компании и процессе трудоустройства.
+5. Автоматизировать проверки Lighthouse при каждом деплое.
+
+## Lighthouse
+
+![Lighthouse Mobile](docs\image.png)
+
+## Деплой
+
+Проект размещён на Vercel.
+
+[Открыть сайт](https://nova-careers-ten.vercel.app/)
