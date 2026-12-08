@@ -6,6 +6,9 @@
   --color-nova-accent: #d4f478;
   --color-nova-muted: #737373;
   --color-nova-border: #e5e5e5;
+  --color-nova-card: #ffffff;
+  --color-nova-secondary: #737373;
+  --color-nova-primary-dark: #404040;
 }
 
 html {

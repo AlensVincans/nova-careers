@@ -8,6 +8,9 @@ interface JobCardProps {
 export default function JobCard({ job }: JobCardProps) {
     return (
         <div className="rounded-lg border border-nova-border bg-nova-card p-6 shadow-md transition-transform duration-300 hover:scale-105">
+            <span className="mb-2 block text-sm font-medium text-nova-primary">
+                {job.team}
+            </span>
             <h3 className="text-xl font-semibold text-nova-primary">{job.title}</h3>
             <p className="mt-2 text-nova-secondary">{job.description}</p>
             <div className="mt-4 flex items-center space-x-4">

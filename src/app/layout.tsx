@@ -26,13 +26,6 @@ export const metadata: Metadata = {
     type: "website",
     url: "/",
   },
-
-  twitter: {
-    card: "summary_large_image",
-    title: "Careers at Nova | Join Our Team",
-    description:
-      "Discover open positions and build your future at Nova.",
-  },
 };
 
 export default function RootLayout({
